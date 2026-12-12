@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bjh11240606-sys.github.io/sitemap.xml
